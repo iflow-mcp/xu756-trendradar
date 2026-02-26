@@ -1,5 +1,5 @@
 [project]
-name = "trendradar-mcp"
+name = "iflow-mcp_xu756-trendradar"
 version = "1.0.1"
 description = "TrendRadar MCP Server - 新闻热点聚合工具"
 requires-python = ">=3.10"
@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.scripts]
-trendradar = "mcp_server.server:run_server"
+iflow-mcp_xu756-trendradar = "mcp_server.server:run_server"
 
 [dependency-groups]
 dev = []

@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: iflow-mcp_xu756-trendradar
+Version: 1.0.1
+Summary: TrendRadar MCP Server - 新闻热点聚合工具
+License-File: LICENSE
+Requires-Python: >=3.10
+Requires-Dist: fastmcp<2.14.0,>=2.12.0
+Requires-Dist: pytz<2026.0,>=2025.2
+Requires-Dist: pyyaml<7.0.0,>=6.0.3
+Requires-Dist: requests<3.0.0,>=2.32.5
+Requires-Dist: websockets<14.0,>=13.0
